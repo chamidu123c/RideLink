@@ -4,7 +4,7 @@ RideLink is a backend microservices solution engineered for a 4-member software 
 
 ---
 
-## 👥 Service Ownership & Student Breakdown (30 Marks Total)
+## 👥 Service Ownership & Student Breakdown
 
 | Member | Microservice | Port | Database (Isolated) | Primary Ownership & Responsibilities |
 |---|---|---|---|---|
